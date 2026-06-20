@@ -1,0 +1,6 @@
+{
+  "name": "Fashion Bulk Connect",
+  "description": "Premium wholesale clothing catalog connect and ordering workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
